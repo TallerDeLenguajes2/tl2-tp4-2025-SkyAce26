@@ -1,0 +1,6 @@
+@ApiCadeteria_HostAddress = http://localhost:5049
+
+GET {{ApiCadeteria_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
